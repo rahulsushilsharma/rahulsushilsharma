@@ -8,6 +8,8 @@ Software Engineer with experience in backend systems, cloud infrastructure, and 
 - Developing AI-enabled systems using LLMs, RAG pipelines, and vector databases
 - Interested in system design, performance, and developer tooling
 
+[![My AI usage: tokens per day](https://raw.githubusercontent.com/rahulsushilsharma/rahulsushilsharma/ai-usage/ai-usage.svg)](https://rahulsharma.app/ai)
+
  Coding + Coffee = My superpowers!
 
 Thanks for stopping by, let's code some magic and build cool stuff together! 
